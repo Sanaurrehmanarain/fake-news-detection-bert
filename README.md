@@ -153,7 +153,7 @@ weighted avg     0.98       0.98      0.98      8117
 
 ## 📦 Pre-trained Model
 
-The repository includes a fine-tuned BERT model stored in the `saved_bert_fake_news_model/` directory.
+The repository includes a fine-tuned BERT model stored in the `saved_bert_fake_news_model/` directory. Because the fine-tuned BERT model weights (`saved_bert_fake_news_model/`) exceed GitHub's standard file size limits, they are hosted separately via GitHub Releases.
 
 This allows you to run the Streamlit application immediately without retraining the model.
 
